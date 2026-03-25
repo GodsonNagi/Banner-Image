@@ -1,0 +1,50 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #252525;
+    font-family: "Baloo Tamma 2", cursive;
+}
+
+/* Main Heading Font */
+.m-heading {
+    font-family: "Roboto Slab", serif;
+}
+
+/* Ensure white text */
+.text-white {
+    color: white !important;
+}
+
+/* Main Container */
+.main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url('https://github.com/harshacc031-dot/img/blob/main/1.png?raw=true');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Aligning items */
+.main_row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Heading size */
+.main_row h1 {
+    font-size: 5rem;
+}
+
+/* Image sizing */
+.main_row img {
+    width: auto;
+    height: 100vh;
+}
